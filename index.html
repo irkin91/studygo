@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <!-- 
+        STUDY GO - Сайт для привлечения студентов из Туркменистана в Турцию
+        Разработан: 2024
+        
+        ДЛЯ РЕДАКТИРОВАНИЯ:
+        - Телефон: найдите "+99363637976" и замените на свой
+        - Цвета: редактируйте в css/style.css в :root секции
+        - Тексты: просто меняйте текст между тегами <p>, <h1> и т.д.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyGo - Образование в Турции | Turkmenistan</title>
+
+    <!-- Подключение шрифтов -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Иконки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Стили -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <!-- Логотип -->
+                <a href="#" class="logo">
+                    <img src="images/logomain.png" alt="StudyGo Logo">
+                    <span class="logo-text">Study<span class="highlight">Go</span></span>
+                </a>
+
+                <!-- Переключатель языков (флажки) -->
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="ru" title="Русский">
+                        <span class="flag">🇷🇺</span>
+                    </button>
+                    <button class="lang-btn" data-lang="tm" title="Türkmen">
+                        <span class="flag">🇹🇲</span>
+                    </button>
+                </div>
+
+                <!-- Меню -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link" data-ru="Главная" data-tm="Baş sahypa">Главная</a></li>
+                    <li><a href="#services" class="nav-link" data-ru="Услуги" data-tm="Hyzmatlar">Услуги</a></li>
+                    <li><a href="#universities" class="nav-link" data-ru="Университеты"
+                            data-tm="Uniwersitetler">Университеты</a></li>
+                    <li><a href="#documents" class="nav-link" data-ru="Документы" data-tm="Resminamalar">Документы</a>
+                    </li>
+                    <li><a href="#contact" class="nav-link" data-ru="Контакты" data-tm="Habarlaşmak">Контакты</a></li>
+                </ul>
+
+                <!-- Кнопка мобильного меню -->
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title" data-ru="Образование в Турции" data-tm="Türkiýede bilim">
+                    Образование в Турции
+                </h1>
+                <p class="hero-subtitle"
+                    data-ru="Поступление в лучшие университеты Турции для студентов из Туркменистана"
+                    data-tm="Türkmenistanly talyplar üçin Türkiýäniň iň gowy uniwersitetlerine girmek">
+                    Поступление в лучшие университеты Турции для студентов из Туркменистана
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary" data-ru="Бесплатная консультация"
+                        data-tm="Mugt maslahat">
+                        Бесплатная консультация
+                    </a>
+                    <a href="#services" class="btn btn-outline" data-ru="Наши услуги" data-tm="Biziň hyzmatlarymyz">
+                        Наши услуги
+                    </a>
+                </div>
+
+                <!-- Быстрые контакты -->
+                <div class="quick-contacts">
+                    <a href="https://imo.im/+99363637976" class="contact-badge imo" title="IMO">
+                        <i class="fas fa-comment-dots"></i>
+                        <span>IMO</span>
+                    </a>
+                    <a href="https://wa.me/99363637976" target="_blank" class="contact-badge whatsapp" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="https://t.me/+99363637976" target="_blank" class="contact-badge telegram" title="Telegram">
+                        <i class="fab fa-telegram"></i>
+                        <span>Telegram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Декоративные элементы -->
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- Секция услуг -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-ru="Что мы предлагаем" data-tm="Biz näme hödürleýäris">Что мы
+                    предлагаем</span>
+                <h2 class="section-title" data-ru="Наши услуги" data-tm="Biziň hyzmatlarymyz">Наши услуги</h2>
+                <p class="section-desc" data-ru="Полное сопровождение на всех этапах поступления"
+                    data-tm="Giriş ähli basgançaklarynda doly ýoldaşlyk">Полное сопровождение на всех этапах поступления
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Услуга 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3 data-ru="Сбор документов" data-tm="Resminamalary ýygnamak">Сбор документов</h3>
+                    <p data-ru="Помощь в подготовке и оформлении всех необходимых документов для поступления. Переводы, апостили, нотариальное заверение."
+                        data-tm="Girmek üçin gerekli ähli resminamalary taýýarlamak we resmileşdirmekde kömek. Terjimeler, apostiller, notarial tassyklamalar.">
+                        Помощь в подготовке и оформлении всех необходимых документов для поступления. Переводы,
+                        апостили, нотариальное заверение.
+                    </p>
+                </div>
+
+                <!-- Услуга 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3 data-ru="Подбор университета" data-tm="Uniwersitet saýlamak">Подбор университета</h3>
+                    <p data-ru="Индивидуальный подбор университетов и специальностей под ваши цели, бюджет и академические достижения."
+                        data-tm="Maksatlaryňyza, bydjediňize we akademik üstünlikleriňize görä uniwersitetleriň we hünärleriň şahsy saýlanyşy.">
+                        Индивидуальный подбор университетов и специальностей под ваши цели, бюджет и академические
+                        достижения.
+                    </p>
+                </div>
+
+                <!-- Услуга 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                    <h3 data-ru="Подача заявлений" data-tm="Arzalary ibermek">Подача заявлений</h3>
+                    <p data-ru="Оформление и подача заявлений в университеты через официальные каналы. Отслеживание статуса заявки."
+                        data-tm="Resmi kanallar arkaly uniwersitetlere arzalaryň resmileşdirilmegi we iberilmegi. Arza ýagdaýyny gözegçilik etmek.">
+                        Оформление и подача заявлений в университеты через официальные каналы. Отслеживание статуса
+                        заявки.
+                    </p>
+                </div>
+
+                <!-- Услуга 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3 data-ru="Визовая поддержка" data-tm="Wiza goldawy">Визовая поддержка</h3>
+                    <p data-ru="Помощь в получении студенческой визы, подготовка пакета документов для консульства Турции."
+                        data-tm="Talyplar wizasyny alyp bilmekde kömek, Türkiýäniň konsullugy üçin resminamalar toplumyny taýýarlamak.">
+                        Помощь в получении студенческой визы, подготовка пакета документов для консульства Турции.
+                    </p>
+                </div>
+
+                <!-- Услуга 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3 data-ru="Трансфер и заселение" data-tm="Transfer we ýerleşdiriş">Трансфер и заселение</h3>
+                    <p data-ru="Встреча в аэропорту, помощь с заселением в общежитие или арендой жилья, оформление ИКАМЭТ."
+                        data-tm="Howa menzilinde garşy alyş, ýatahana ýerleşmek ýa-da jaý kiresi bilen kömek, IKAMET resmileşdirmek.">
+                        Встреча в аэропорту, помощь с заселением в общежитие или арендой жилья, оформление ИКАМЭТ.
+                    </p>
+                </div>
+
+                <!-- Услуга 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3 data-ru="Языковые курсы" data-tm="Dil kurslary">Языковые курсы</h3>
+                    <p data-ru="Подготовка к экзаменам по турецкому (TYS, TOMER) и английскому языку (TOEFL, IELTS)."
+                        data-tm="Türk (TYS, TOMER) we iňlis (TOEFL, IELTS) dilleri boýunça synaglara taýýarlyk.">
+                        Подготовка к экзаменам по турецкому (TYS, TOMER) и английскому языку (TOEFL, IELTS).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция документов -->
+    <section class="documents" id="documents">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-ru="Необходимые документы" data-tm="Gerekli resminamalar">Необходимые
+                    документы</span>
+                <h2 class="section-title" data-ru="Помощь в оформлении" data-tm="Resmileşdirmekde kömek">Помощь в
+                    оформлении</h2>
+            </div>
+
+            <div class="documents-content">
+                <div class="doc-list">
+                    <div class="doc-item">
+                        <div class="doc-number">01</div>
+                        <div class="doc-info">
+                            <h4 data-ru="Аттестат о среднем образовании" data-tm="Orta bilim şahadatnamasy">Аттестат о
+                                среднем образовании</h4>
+                            <p data-ru="Оригинал + нотариально заверенный перевод на турецкий/английский язык"
+                                data-tm="Asyl nusgasy + türk/iňlis diline notarial tassyklanan terjimesi">Оригинал +
+                                нотариально заверенный перевод на турецкий/английский язык</p>
+                        </div>
+                    </div>
+
+                    <div class="doc-item">
+                        <div class="doc-number">02</div>
+                        <div class="doc-info">
+                            <h4 data-ru="Транскрипт (оценки)" data-tm="Transkript (baha)">Транскрипт (оценки)</h4>
+                            <p data-ru="Выписка с оценками за все годы обучения с переводом"
+                                data-tm="Bütin okuw ýyllary üçin bahalar bilen çykyş, terjime bilen">Выписка с оценками
+                                за все годы обучения с переводом</p>
+                        </div>
+                    </div>
+
+                    <div class="doc-item">
+                        <div class="doc-number">03</div>
+                        <div class="doc-info">
+                            <h4 data-ru="Паспорт" data-tm="Pasport">Паспорт</h4>
+                            <p data-ru="Загранпаспорт с действующим сроком (минимум 1 год)"
+                                data-tm="Işjeň möhletli (iň az 1 ýyl) pasport">Загранпаспорт с действующим сроком
+                                (минимум 1 год)</p>
+                        </div>
+                    </div>
+
+                    <div class="doc-item">
+                        <div class="doc-number">04</div>
+                        <div class="doc-info">
+                            <h4 data-ru="Фотографии" data-tm="Suratlar">Фотографии</h4>
+                            <p data-ru="6 фото 3.5×4.5 см на белом фоне (биометрические)"
+                                data-tm="Ak fon üstünde 3.5×4.5 sm 6 surat (biometrik)">6 фото 3.5×4.5 см на белом фоне
+                                (биометрические)</p>
+                        </div>
+                    </div>
+
+                    <div class="doc-item">
+                        <div class="doc-number">05</div>
+                        <div class="doc-info">
+                            <h4 data-ru="Справка об эквивалентности" data-tm="Deňgürlik şahadatnamasy">Справка об
+                                эквивалентности</h4>
+                            <p data-ru="Свидетельство об эквивалентности диплома (берется в Турции)"
+                                data-tm="Diplomyň deňgürlik şahadatnamasy (Türkiýede alynýar)">Свидетельство об
+                                эквивалентности диплома (берется в Турции)</p>
+                        </div>
+                    </div>
+
+                    <div class="doc-item">
+                        <div class="doc-number">06</div>
+                        <div class="doc-info">
+                            <h4 data-ru="Результаты экзаменов" data-tm="Synag netijeleri">Результаты экзаменов</h4>
+                            <p data-ru="TR-YÖS, SAT, IB или другие международные экзамены"
+                                data-tm="TR-YÖS, SAT, IB ýa-da başga halkara synaglary">TR-YÖS, SAT, IB или другие
+                                международные экзамены</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="doc-note">
+                    <i class="fas fa-info-circle"></i>
+                    <p data-ru="Мы помогаем собрать, перевести и заверить ВСЕ документы. Вам не нужно беспокоиться о бюрократии!"
+                        data-tm="Ähli resminamalary ýygnamaga, terjime etmäge we tassyklamaga kömek edýäris. Resmilikler barada aladalanmaly däl!">
+                        Мы помогаем собрать, перевести и заверить ВСЕ документы. Вам не нужно беспокоиться о бюрократии!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция университетов -->
+    <section class="universities" id="universities">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-ru="Партнеры" data-tm="Hyzmatdaşlar">Партнеры</span>
+                <h2 class="section-title" data-ru="Университеты Турции" data-tm="Türkiýäniň uniwersitetleri">
+                    Университеты Турции</h2>
+            </div>
+
+            <div class="universities-grid">
+                <div class="uni-card">
+                    <div class="uni-logo">ITU</div>
+                    <h4>Istanbul Technical University</h4>
+                    <span class="uni-location"><i class="fas fa-map-marker-alt"></i> Istanbul</span>
+                </div>
+
+                <div class="uni-card">
+                    <div class="uni-logo">METU</div>
+                    <h4>Middle East Technical University</h4>
+                    <span class="uni-location"><i class="fas fa-map-marker-alt"></i> Ankara</span>
+                </div>
+
+                <div class="uni-card">
+                    <div class="uni-logo">BU</div>
+                    <h4>Bogaziçi University</h4>
+                    <span class="uni-location"><i class="fas fa-map-marker-alt"></i> Istanbul</span>
+                </div>
+
+                <div class="uni-card">
+                    <div class="uni-logo">AU</div>
+                    <h4>Ankara University</h4>
+                    <span class="uni-location"><i class="fas fa-map-marker-alt"></i> Ankara</span>
+                </div>
+
+                <div class="uni-card">
+                    <div class="uni-logo">DEU</div>
+                    <h4>Dokuz Eylul University</h4>
+                    <span class="uni-location"><i class="fas fa-map-marker-alt"></i> Izmir</span>
+                </div>
+
+                <div class="uni-card">
+                    <div class="uni-logo">CU</div>
+                    <h4>Çankaya University</h4>
+                    <span class="uni-location"><i class="fas fa-map-marker-alt"></i> Ankara</span>
+                </div>
+            </div>
+
+            <p class="universities-note" data-ru="И еще 50+ университетов-партнеров по всей Турции"
+                data-tm="Türkiýeniň ähli ýerinde ýene 50+ hyzmatdaş uniwersitet">И еще 50+ университетов-партнеров по
+                всей Турции</p>
+        </div>
+    </section>
+
+    <!-- Секция контактов -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-tag light" data-ru="Свяжитесь с нами" data-tm="Biz bilen habarlaşyň">Свяжитесь
+                        с нами</span>
+                    <h2 data-ru="Начните свой путь к образованию в Турции" data-tm="Türkiýede bilim ýolyňyza başlaň">
+                        Начните свой путь к образованию в Турции</h2>
+                    <p data-ru="Получите бесплатную консультацию уже сегодня. Наши специалисты ответят на все ваши вопросы."
+                        data-tm="Şu gün mugt maslahat alyň. Hünärmenlerimiz ähli soraglaryňyza jogap bererler.">
+                        Получите бесплатную консультацию уже сегодня. Наши специалисты ответят на все ваши вопросы.
+                    </p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <span data-ru="Телефон" data-tm="Telefon">Телефон</span>
+                                <a href="tel:+99363637976">+993 63 637976</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span data-ru="Email" data-tm="Email">Email</span>
+                                <a href="mailto:info@studygo.tm">info@studygo.tm</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span data-ru="Адрес" data-tm="Salgy">Адрес</span>
+                                <span data-ru="Ашхабад, Туркменистан" data-tm="Aşgabat, Türkmenistan">Ашхабад,
+                                    Туркменистан</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Социальные ссылки -->
+                    <div class="social-links">
+                        <a href="https://imo.im/+99363637976" class="social-btn imo" title="IMO">
+                            <i class="fas fa-comment-dots"></i>
+                        </a>
+                        <a href="https://wa.me/99363637976" target="_blank" class="social-btn whatsapp"
+                            title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://t.me/+99363637976" target="_blank" class="social-btn telegram"
+                            title="Telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="https://instagram.com/studygo.tm" target="_blank" class="social-btn instagram"
+                            title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Форма обратной связи -->
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3 data-ru="Оставить заявку" data-tm="Arza bırakmak">Оставить заявку</h3>
+
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name" data-ru="Ваше имя" data-tm="Adyňyz">Ваше имя</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="tel" id="phone" required placeholder=" ">
+                            <label for="phone" data-ru="Телефон" data-tm="Telefon">Телефон</label>
+                        </div>
+
+                        <div class="form-group">
+                            <select id="service" required>
+                                <option value="" data-ru="Выберите услугу" data-tm="Hyzmat saýlaň">Выберите услугу
+                                </option>
+                                <option value="documents" data-ru="Сбор документов" data-tm="Resminamalary ýygnamak">
+                                    Сбор документов</option>
+                                <option value="application" data-ru="Подача заявления" data-tm="Arza ibermek">Подача
+                                    заявления</option>
+                                <option value="visa" data-ru="Визовая поддержка" data-tm="Wiza goldawy">Визовая
+                                    поддержка</option>
+                                <option value="full" data-ru="Полное сопровождение" data-tm="Doly ýoldaşlyk">Полное
+                                    сопровождение</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder=" "></textarea>
+                            <label for="message" data-ru="Сообщение" data-tm="Habar">Сообщение</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span data-ru="Отправить заявку" data-tm="Arza ibermek">Отправить заявку</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="StudyGo" class="footer-logo">
+                    <p data-ru="Ваш надежный партнер в получении образования в Турции. Мы помогаем студентам из Туркменистана поступить в лучшие турецкие университеты."
+                        data-tm="Türkiýede bilim almakda ygtybarly hyzmatdaşyňyz. Biz Türkmenistanly talyplara iň gowy türk uniwersitetlerine girmäge kömek edýäris.">
+                        Ваш надежный партнер в получении образования в Турции.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4 data-ru="Быстрые ссылки" data-tm="Çalt baglar">Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="#services" data-ru="Услуги" data-tm="Hyzmatlar">Услуги</a></li>
+                        <li><a href="#universities" data-ru="Университеты" data-tm="Uniwersitetler">Университеты</a>
+                        </li>
+                        <li><a href="#documents" data-ru="Документы" data-tm="Resminamalar">Документы</a></li>
+                        <li><a href="#contact" data-ru="Контакты" data-tm="Habarlaşmak">Контакты</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4 data-ru="Контакты" data-tm="Habarlaşmak">Контакты</h4>
+                    <p><i class="fas fa-phone"></i> +993 63 637976</p>
+                    <p><i class="fas fa-envelope"></i> info@studygo.tm</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/99363637976" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://t.me/+99363637976" target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a href="imo://chat?number=+99363637976"><i class="fas fa-comment-dots"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 StudyGo. <span data-ru="Все права защищены." data-tm="Ähli hukuklar goralan.">Все права
+                        защищены.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Наверх" -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Подключение JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
